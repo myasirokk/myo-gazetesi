@@ -1,8 +1,8 @@
 {
-  "issue": 18,
-  "date": "28 Kasım 2026, Cumartesi",
-  "date_key": "2026-11-28",
-  "quote": "\"Ortak vizyon, farklı yetkinlikleri güçlü bir gelecekte buluşturur.\"",
+  "issue": 19,
+  "date": "29 Kasım 2026, Pazar",
+  "date_key": "2026-11-29",
+  "quote": "\"Sürdürülebilir büyüme, bugünün başarısını yarının sorumluluğuyla birleştirir.\"",
   "lead": {
     "title": "Dicle Elektrik Şebeke Yatırımlarını Sürdürüyor",
     "deck": "Kayıpsız, kesintisiz ve kaliteli enerji arzı hedefiyle dağıtım altyapısı yenileniyor ve güçlendiriliyor.",
@@ -13,17 +13,11 @@
     "body": "Eksim Holding ve grup şirketlerinin farklı sektörlerdeki yetkinliği; güven, yenilikçilik ve sorumlu büyüme yaklaşımıyla ortak bir kurumsal vizyonda buluşuyor."
   },
   "fact": {
-    "title": "Dağıtım Şebekesi",
-    "body": "Elektriği iletim sisteminden alıp tüketicilere güvenli, sürekli ve kaliteli biçimde ulaştıran altyapı bütünüdür."
+    "title": "Yenilenebilir Üretim",
+    "body": "Rüzgâr, güneş ve su gibi doğal olarak yenilenen kaynaklardan düşük karbonlu elektrik üretimidir."
   },
   "news": {
     "holding": [
-      {
-        "title": "Eksim Holding Kurumsal Dönüşüm Programlarını Yaygınlaştırıyor",
-        "desc": "Grup şirketlerinde verimlilik, dijitalleşme ve ortak çalışma kültürünü geliştiren uygulamalar hayata geçiriliyor.",
-        "url": "https://eksim.com.tr/",
-        "image": ""
-      },
       {
         "title": "Eksim Holding Toplumsal Fayda Projelerine Destek Veriyor",
         "desc": "Eğitim, çevre ve sosyal dayanışma odaklı çalışmalar paydaşlarla iş birliği içinde yürütülüyor.",
@@ -41,15 +35,15 @@
         "desc": "Holding, enerji, altyapı ve gıda alanlarındaki yatırımlarını uzun vadeli değer üretme yaklaşımıyla sürdürüyor.",
         "url": "https://eksim.com.tr/",
         "image": ""
+      },
+      {
+        "title": "Eksim Holding Kurumsal Dönüşüm Programlarını Yaygınlaştırıyor",
+        "desc": "Grup şirketlerinde verimlilik, dijitalleşme ve ortak çalışma kültürünü geliştiren uygulamalar hayata geçiriliyor.",
+        "url": "https://eksim.com.tr/",
+        "image": ""
       }
     ],
     "dicle": [
-      {
-        "title": "Dicle Elektrik Dijital Şebeke Uygulamalarını Geliştiriyor",
-        "desc": "Uzaktan izleme, otomasyon ve veri analitiği çözümleriyle saha operasyonlarının etkinliği artırılıyor.",
-        "url": "https://www.dicleelektrik.com.tr/",
-        "image": ""
-      },
       {
         "title": "Dicle Elektrik Enerji Verimliliği Bilincini Destekliyor",
         "desc": "Tüketicilere yönelik bilgilendirme çalışmalarıyla enerjinin verimli ve güvenli kullanımı teşvik ediliyor.",
@@ -67,15 +61,15 @@
         "desc": "Kayıpsız, kesintisiz ve kaliteli enerji arzı hedefiyle dağıtım altyapısı yenileniyor ve güçlendiriliyor.",
         "url": "https://www.dicleelektrik.com.tr/",
         "image": ""
+      },
+      {
+        "title": "Dicle Elektrik Dijital Şebeke Uygulamalarını Geliştiriyor",
+        "desc": "Uzaktan izleme, otomasyon ve veri analitiği çözümleriyle saha operasyonlarının etkinliği artırılıyor.",
+        "url": "https://www.dicleelektrik.com.tr/",
+        "image": ""
       }
     ],
     "enerji": [
-      {
-        "title": "Eksim Enerji Santrallerinde Verimlilik Odaklı Çalışmalar Yürütüyor",
-        "desc": "Varlık yönetimi ve kestirimci bakım uygulamalarıyla üretim sürekliliği destekleniyor.",
-        "url": "https://eksimenerji.com.tr/",
-        "image": ""
-      },
       {
         "title": "Eksim Enerji Karbonsuzlaşma Hedeflerine Katkı Sunuyor",
         "desc": "Yenilenebilir kaynaklara dayalı üretim faaliyetleri sürdürülebilir gelecek vizyonuyla geliştiriliyor.",
@@ -93,15 +87,15 @@
         "desc": "Rüzgâr ve hidroelektrik santrallerindeki işletme disipliniyle temiz enerji üretimine katkı sağlanıyor.",
         "url": "https://eksimenerji.com.tr/",
         "image": ""
+      },
+      {
+        "title": "Eksim Enerji Santrallerinde Verimlilik Odaklı Çalışmalar Yürütüyor",
+        "desc": "Varlık yönetimi ve kestirimci bakım uygulamalarıyla üretim sürekliliği destekleniyor.",
+        "url": "https://eksimenerji.com.tr/",
+        "image": ""
       }
     ],
     "grup": [
-      {
-        "title": "Eksim Ventures Girişimcilik Ekosistemini Destekliyor",
-        "desc": "Teknoloji ve yenilik odaklı girişimlerin ölçeklenmesine katkı sunan iş birlikleri geliştiriliyor.",
-        "url": "https://eksim.com.tr/",
-        "image": ""
-      },
       {
         "title": "Grup Şirketlerinde Dijital Dönüşüm Uygulamaları Yaygınlaşıyor",
         "desc": "Veriye dayalı karar alma ve süreç otomasyonu farklı iş kollarında verimliliği artırıyor.",
@@ -117,6 +111,12 @@
       {
         "title": "Eksim Grup Şirketleri Ortak Değer Üretmeye Odaklanıyor",
         "desc": "Farklı sektörlerde faaliyet gösteren şirketler yenilikçilik, kalite ve sürdürülebilirlik ilkeleriyle çalışmalarını sürdürüyor.",
+        "url": "https://eksim.com.tr/",
+        "image": ""
+      },
+      {
+        "title": "Eksim Ventures Girişimcilik Ekosistemini Destekliyor",
+        "desc": "Teknoloji ve yenilik odaklı girişimlerin ölçeklenmesine katkı sunan iş birlikleri geliştiriliyor.",
         "url": "https://eksim.com.tr/",
         "image": ""
       }
