@@ -1,6 +1,12 @@
 {
-  "updated_at": "2026-12-04T08:02:16+03:00",
+  "updated_at": "2026-12-05T16:04:06+03:00",
   "editions": [
+    {
+      "date_key": "2026-12-05",
+      "date": "5 Aralık 2026, Cumartesi",
+      "issue": 25,
+      "file": "data/archive/eksim_2026-12-05.json"
+    },
     {
       "date_key": "2026-12-04",
       "date": "4 Aralık 2026, Cuma",
@@ -36,12 +42,6 @@
       "date": "28 Kasım 2026, Cumartesi",
       "issue": 18,
       "file": "data/archive/eksim_2026-11-28.json"
-    },
-    {
-      "date_key": "2026-11-27",
-      "date": "27 Kasım 2026, Cuma",
-      "issue": 17,
-      "file": "data/archive/eksim_2026-11-27.json"
     }
   ]
 }
