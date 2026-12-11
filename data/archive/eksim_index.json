@@ -1,6 +1,12 @@
 {
-  "updated_at": "2026-12-10T22:22:09+03:00",
+  "updated_at": "2026-12-11T23:35:24+03:00",
   "editions": [
+    {
+      "date_key": "2026-12-11",
+      "date": "11 Aralık 2026, Cuma",
+      "issue": 31,
+      "file": "data/archive/eksim_2026-12-11.json"
+    },
     {
       "date_key": "2026-12-10",
       "date": "10 Aralık 2026, Perşembe",
